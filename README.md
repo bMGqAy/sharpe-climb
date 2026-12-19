@@ -1,3 +1,4 @@
+
 # sharpe-climb: one trading strategy, better one pull request at a time
 
 An open effort to improve one shared trading strategy, `strategy/`. It trades eight symbols on hourly bars: cbBTC,
@@ -103,3 +104,4 @@ samples, for a reason that holds across the market's regimes, is the kind that c
 - `data/samples/`: the public sample paths.
 - `DESIGN.md`: the contract.
 - `NOTICE.md`: where the data comes from.
+[![make.fun bounty](https://make.fun/badge/desk-sharpe-climb-20261217.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217) [![rank](https://make.fun/badge/desk-sharpe-climb-20261217/bMGqAy/sharpe-climb/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217) [![reward](https://make.fun/badge/desk-sharpe-climb-20261217/bMGqAy/sharpe-climb/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217)
